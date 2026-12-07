@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomoc - Odmutowani</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo-box">
+            <span class="logo-title">Odmutowani</span>
+            <span class="logo-subtitle">Serwer VoIP</span>
+        </a>
+        <nav>
+            <a href="index.html" aria-label="Strona główna">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/>
+                </svg>
+            </a>
+            <a href="uzytkownicy.html">Uzytkownicy</a>
+            <a href="administracja.html">Administracja</a>
+            <a href="pomoc.html" class="active">Pomoc</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="appeal-card">
+            <h2>Odwołania do banów:</h2>
+            <form class="appeal-form" action="https://formspree.io/f/mgakorpp" method="POST">
+                <input type="text" name="Nazwa_uzytkownika" class="appeal-input" placeholder="Nazwa użytkownika" required>
+                <input type="text" name="ID_uzytkownika" class="appeal-input" placeholder="ID Użytkownika" required>
+                <input type="text" name="Powod_bana" class="appeal-input" placeholder="Powód bana" required>
+                <button type="submit" class="appeal-submit">Prześlij</button>
+            </form>
+        </section>
+
+        <section class="contact-info">
+            <h3>Wszelkie pytania kierować na maila:</h3>
+            <a href="mailto:odmutowani@proton.me">odmutowani@proton.me</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-brand">
+            <span class="footer-logo">Odmutowani</span>
+            <span class="footer-sub">Serwer VoIP</span>
+        </div>
+        <div class="footer-links">
+            <a href="uzytkownicy.html">Uzytkownicy</a>
+            <a href="administracja.html">Administracja</a>
+            <a href="pomoc.html">Pomoc</a>
+        </div>
+    </footer>
+
+</body>
+</html>
